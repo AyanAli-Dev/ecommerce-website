@@ -1,4 +1,4 @@
-# NovaMart - E-commerce Website
+# VEXORA - E-commerce Website
 
 A responsive e-commerce storefront where users can browse products, search and filter by category, save items to a wishlist and manage their shopping cart.
 
